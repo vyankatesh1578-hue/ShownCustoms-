@@ -98,13 +98,13 @@ def default_reply_keyboard() -> ReplyKeyboardMarkup:
         resize_keyboard=True
     )
 
-MAIN_OWNER = 8062871988
-SUPER_ADMIN_NAME = "@sahilxalone"
-SUPER_ADMIN_LINK = "https://t.me/sahilxalone"
-SUPER_ADMINS = [8062871988]
+MAIN_OWNER = 8886907325
+SUPER_ADMIN_NAME = "@Xyra_0"
+SUPER_ADMIN_LINK = "https://t.me/Xyra_0"
+SUPER_ADMINS = [8886907325]
 
-BOT_TOKEN = "8721285080:AAFKT0Lz1_RZA7qiqPVd13ChYTgcZexzxNg"
-LOG_CHANNEL_ID = -1003978116236
+BOT_TOKEN = ""
+LOG_CHANNEL_ID = -1004434276284
 
 _DATA_FILE = "bla1st_data.json"
 _VERSION = "v3.2-PREMIUM"
